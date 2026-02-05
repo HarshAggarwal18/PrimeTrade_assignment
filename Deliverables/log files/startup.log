@@ -1,0 +1,4 @@
+2026-02-05T09:03:39.064+05:30  INFO 32292 --- [           main] c.e.assignment.AssignmentApplication     : Started AssignmentApplication in 2.665 seconds (process running for 3.111)                                                                        
+2026-02-05T09:04:53.003+05:30  INFO 32292 --- [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'                      
+2026-02-05T09:04:53.003+05:30  INFO 32292 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'                                  
+2026-02-05T09:04:53.004+05:30  INFO 32292 --- [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
